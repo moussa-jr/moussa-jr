@@ -1,6 +1,6 @@
 # Hi 👋, I'm Mohamed Moussa
 
-### Data Analyst & Statistics Student
+### Statistics student (graduating 2027) | Data analytics
 
 - 🔭 I'm currently working on **Cleaning and analyzing diverse datasets to extract business insights**
 
@@ -8,13 +8,13 @@
 
 - 👯 I'm looking to collaborate on **Open-source Data Analysis projects or Kaggle competitions**
 
-- 🤝 I'm looking for help with **Mastering Python for Data Science and Machine Learning models**
-
 - 💬 Ask me about **Statistics, Data Visualization (Tableau/Power BI), and Excel**
 
-- 📫 How to reach me **moussajr21@gmail.com**
+- 📊 Featured projects: [Cyclistic bike-share analysis](https://github.com/moussa-jr/cyclistic-bike-share-analysis-2019) | [Olist e-commerce analysis](https://github.com/moussa-jr/olist-ecommerce-data-analysis)
 
-- ⚡ Fun fact **I can see patterns in numbers that others see as just "noise**
+- 💼 LinkedIn: [mohamed-moussa-jr](https://linkedin.com/in/mohamed-moussa-jr)
+
+- 📫 How to reach me **moussajr21@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
